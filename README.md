@@ -119,12 +119,6 @@ Procuro minha primeira oportunidade na área da tecnologia.
   />
 </a>
 
-<a href="https://wa.me/5531985303132">
-  <img
-    src="https://img.shields.io/badge/WhatsApp-111827?style=for-the-badge&logo=whatsapp&logoColor=25D366"
-    alt="WhatsApp"
-  />
-</a>
 
 <br><br>
 
