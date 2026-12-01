@@ -32,8 +32,9 @@ Procuro minha primeira oportunidade na área da tecnologia.
 
 | Categoria | Stack |
 | :--- | :--- |
-| Linguagens | Java, C#, SQL, Python |
-| Frameworks | Spring Boot, .NET, JavaFX, Windows Forms |
+| Linguagens | Java, C#, SQL |
+| Front-end | HTML5, CSS3, JavaScript |
+| Frameworks | .NET, Windows Forms |
 | Bancos de dados | MySQL, PostgreSQL |
 | Ferramentas | Git, GitHub, Linux |
 | Ambientes | IntelliJ IDEA, Visual Studio, VS Code |
