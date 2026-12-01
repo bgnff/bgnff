@@ -54,11 +54,6 @@ Procuro minha primeira oportunidade na área da tecnologia.
 
 *Disponível para oportunidades de estágio e desenvolvimento júnior.*
 
-
-<br><br>
-
-<i>Aberto a oportunidades de estágio e desenvolvimento júnior.</i>
-
 </div>
 
 ## Contribuições
