@@ -17,9 +17,10 @@
   alt="Levi Ackerman em Attack on Titan"
 />
 
-Seja **bem-vindo ao meu perfil!** Moro em Ribeirão das Neves - MG e curso **Análise e Desenvolvimento de Sistemas no SENAI CTTI**.
+Diretamente de Ribeirão das Neves - MG sou estudante de **Análise e Desenvolvimento de Sistemas no SENAI CTTI**.
 
-Tenho interesse em seguir carreira como dev. Sou apaixonado por automações, IA e desenvolver novas soluções.
+Gosto de entender como tudo realmente funciona. A lógica por trás do software, cada ligação, dados, estrutura que fazem a ideia realmente funcionar. 
+Sou apaixonado por automações, IA e desenvolver novas soluções.
 
 Procuro minha primeira oportunidade na área da tecnologia.
 
