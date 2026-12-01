@@ -28,52 +28,40 @@ Procuro minha primeira oportunidade na área da tecnologia.
 
 ---
 
-### Tecnologias e ferramentas
+## Tecnologias
 
-<div align="center">
+| Categoria | Stack |
+| :--- | :--- |
+| Linguagens | Java, C#, SQL, Python |
+| Frameworks | Spring Boot, .NET, JavaFX, Windows Forms |
+| Bancos de dados | MySQL, PostgreSQL |
+| Ferramentas | Git, GitHub, Linux |
+| Ambientes | IntelliJ IDEA, Visual Studio, VS Code |
 
-<img
-  src="https://skillicons.dev/icons?i=java,mysql,postgres,git,github,linux,idea,vscode,visualstudio&theme=dark"
-  alt="Java, MySQL, PostgreSQL, Git, GitHub, Linux, IntelliJ IDEA, VS Code e Visual Studio"
-/>
+## Projetos selecionados
 
-</div>
-
-#### Em aprendizagem e uso em projetos
-
-<div align="center">
-
-<img
-  src="https://skillicons.dev/icons?i=python,cs,dotnet&theme=dark"
-  alt="Python, C# e .NET"
-/>
-
-</div>
-
----
-
-### Projetos em destaque
-
-| Projeto | Descrição | Tecnologias |
+| Projeto | Descrição | Stack |
 | :--- | :--- | :--- |
-| [PataHub](https://github.com/PipitoDev/PetShop_App) | Sistema completo de gestão operacional para petshops. | C# · Windows Forms · MySQL |
-| **Conecta CDL**  | Sistema para organizar fornecedores e parceiros da Fundação CDL-BH. | Java · Spring Boot · MySQL · React · IA |
-| [SISM — Atividades SENAI](https://github.com/bgnff/SENAI-SISM2026-ATIVIDADES) | Atividades e projetos que mostram minha trajetória e evolução no SENAI. | Lógica · Back-End · Banco de dados |
+| [PataHub](https://github.com/PipitoDev/PetShop_App) | Gestão operacional de pet shops. | C# · Windows Forms · MySQL |
+| Conecta CDL | Gestão de fornecedores e parceiros da Fundação CDL-BH. | Java · Spring Boot · MySQL · React · IA |
+| [KBJ-Control](https://github.com/bgnff/KBJ-Control) | Controle de acesso e registro de visitantes. | C# · Windows Forms |
+| [Beloop-Manut](https://github.com/bgnff/Beloop-Manut) | Gestão de equipamentos e manutenções. | C# |
+| [SENAI Studies](https://github.com/bgnff/SENAI-SISM2026-ATIVIDADES) | Estudos e projetos acadêmicos. | Java · C# · SQL |
 
----
+## Contato
 
-### Estatísticas do GitHub
+[LinkedIn](https://www.linkedin.com/in/brayan-oliveira-955242351/) · [E-mail](mailto:contatobgnx@gmail.com)
 
-<div align="center">
-  <img width="49%" src="./profile/stats.svg" alt="Estatísticas do GitHub" />
-  <img width="49%" src="./profile/top-langs.svg" alt="Linguagens mais utilizadas" />
+*Disponível para oportunidades de estágio e desenvolvimento júnior.*
+
+
+<br><br>
+
+<i>Aberto a oportunidades de estágio e desenvolvimento júnior.</i>
+
 </div>
 
----
-
-### Contribuições
-
-<div align="center">
+## Contribuições
 
 <picture>
   <source
@@ -85,43 +73,8 @@ Procuro minha primeira oportunidade na área da tecnologia.
     srcset="https://raw.githubusercontent.com/bgnff/bgnff/output/github-contribution-grid-snake.svg"
   />
   <img
+    alt="GitHub contribution snake"
     src="https://raw.githubusercontent.com/bgnff/bgnff/output/github-contribution-grid-snake.svg"
-    alt="Animação das contribuições no GitHub"
+    width="100%"
   />
 </picture>
-
-</div>
-
----
-
-### Contato
-
-<div align="center">
-
-<a href="https://www.instagram.com/bgnff_/">
-  <img
-    src="https://img.shields.io/badge/Instagram-111827?style=for-the-badge&logo=instagram&logoColor=E4405F"
-    alt="Instagram"
-  />
-</a>
-
-<a href="https://www.linkedin.com/in/brayan-oliveira-955242351/">
-  <img
-    src="https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=00d9ff"
-    alt="LinkedIn"
-  />
-</a>
-
-<a href="mailto:contatobgnx@gmail.com">
-  <img
-    src="https://img.shields.io/badge/E--mail-111827?style=for-the-badge&logo=gmail&logoColor=8b5cf6"
-    alt="E-mail"
-  />
-</a>
-
-
-<br><br>
-
-<i>Aberto a oportunidades de estágio e desenvolvimento júnior.</i>
-
-</div>
