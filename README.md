@@ -57,7 +57,7 @@ Procuro minha primeira oportunidade na área da tecnologia.
 | Projeto | Descrição | Tecnologias |
 | :--- | :--- | :--- |
 | [PataHub](https://github.com/PipitoDev/PetShop_App) | Sistema completo de gestão operacional para petshops. | C# · Windows Forms · MySQL |
-| **Conecta CDL**  | Sistema para organizar fornecedores e parceiros da Fundação CDL-BH. | Java · Spring Boot · MySQL · React |
+| **Conecta CDL**  | Sistema para organizar fornecedores e parceiros da Fundação CDL-BH. | Java · Spring Boot · MySQL · React · IA |
 | [SISM — Atividades SENAI](https://github.com/bgnff/SENAI-SISM2026-ATIVIDADES) | Atividades e projetos que mostram minha trajetória e evolução no SENAI. | Lógica · Back-End · Banco de dados |
 
 ---
