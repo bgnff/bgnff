@@ -1,6 +1,6 @@
 <picture>
   <img
-    src="assets/banner.png"
+    src="assets/bannernv.png"
     alt="Brayan Oliveira — Desenvolvimento de sistemas - BackEnd"
     width="100%"
   />
